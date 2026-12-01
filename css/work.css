@@ -1,0 +1,348 @@
+/*--------------------------------
+ 作品の個別ページ（works/*.html）
+---------------------------------*/
+
+.work-page #wrapper {
+  padding-top: 68px;
+}
+
+.work-page #gnav li a.is-current::after {
+  width: 100%;
+}
+
+.work-hero {
+  padding: 70px 0 40px;
+  text-align: center;
+}
+
+.work-hero .inner,
+.work-body .inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.work-breadcrumb {
+  font-size: 12px;
+  margin-bottom: 18px;
+  color: #888;
+}
+
+.work-breadcrumb a {
+  color: #888;
+}
+
+.work-breadcrumb a:hover {
+  color: #1ca9e3;
+}
+
+.work-title {
+  font-family: "Open sans", sans-serif;
+  font-size: 40px;
+  font-weight: bold;
+  line-height: 1.25;
+  letter-spacing: .03em;
+}
+
+.work-lead {
+  font-size: 17px;
+  margin-top: 14px;
+}
+
+.work-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.work-tags li {
+  font-size: 12px;
+  line-height: 1;
+  padding: 7px 12px;
+  border: 1px solid #ccc;
+  border-radius: 999px;
+  background: #fff;
+}
+
+.work-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.work-links a {
+  font-size: 13px;
+  font-weight: bold;
+  display: inline-block;
+  padding: 10px 20px;
+  transition: .2s;
+  color: #333;
+  border: 2px solid #333;
+  border-radius: 4px;
+}
+
+.work-links a:hover {
+  color: #fff;
+  background: #333;
+}
+
+.work-links a.is-primary {
+  color: #fff;
+  background: #333;
+}
+
+.work-links a.is-primary:hover {
+  background: #1ca9e3;
+  border-color: #1ca9e3;
+}
+
+.work-cover {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.work-cover img {
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px 0 rgba(0, 0, 0, .15);
+}
+
+.work-body {
+  padding: 60px 0 100px;
+}
+
+.work-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 60px;
+}
+
+.work-fact {
+  padding: 20px 18px;
+  text-align: center;
+  border-radius: 6px;
+  background: #f7f7f7;
+}
+
+.work-fact-value {
+  font-family: "Open sans", sans-serif;
+  font-size: 26px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.work-fact-label {
+  font-size: 12px;
+  margin-top: 6px;
+  color: #666;
+}
+
+.work-section {
+  margin-bottom: 56px;
+}
+
+.work-section h2 {
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 1.4;
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #333;
+}
+
+.work-section h3 {
+  font-size: 17px;
+  font-weight: bold;
+  margin: 28px 0 8px;
+}
+
+.work-section p {
+  margin-bottom: 1em;
+}
+
+.work-section ul.work-list,
+.work-section ol.work-list {
+  margin: 0 0 1em 1.4em;
+}
+
+.work-section ul.work-list li {
+  list-style: disc;
+  margin-bottom: 6px;
+}
+
+.work-section ol.work-list li {
+  list-style: decimal;
+  margin-bottom: 6px;
+}
+
+.work-section code {
+  font-family: Menlo, Consolas, monospace;
+  font-size: .9em;
+  padding: 1px 5px;
+  border-radius: 3px;
+  background: #f0f0f0;
+}
+
+.work-figure {
+  margin: 26px 0 30px;
+}
+
+.work-figure img {
+  width: 100%;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+}
+
+.work-figure figcaption {
+  font-size: 12px;
+  margin-top: 8px;
+  text-align: center;
+  color: #777;
+}
+
+.work-figure-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.work-stack {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  border-top: 1px solid #e5e5e5;
+}
+
+.work-stack dt,
+.work-stack dd {
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.work-stack dt {
+  font-weight: bold;
+}
+
+.work-note {
+  font-size: 12px;
+  line-height: 1.7;
+  margin-top: 40px;
+  padding: 16px 18px;
+  color: #666;
+  border-radius: 6px;
+  background: #f7f7f7;
+}
+
+.work-pager {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 70px;
+  padding-top: 30px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.work-pager a {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+
+.work-pager a:hover {
+  color: #1ca9e3;
+}
+
+.work-pager .work-pager-label {
+  font-size: 11px;
+  font-weight: normal;
+  display: block;
+  color: #888;
+}
+
+.work-pager .is-next {
+  margin-left: auto;
+  text-align: right;
+}
+
+.work-back {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.work-back a {
+  font-size: 13px;
+  font-weight: bold;
+  display: inline-block;
+  padding: 10px 26px;
+  color: #333;
+  border: 2px solid #333;
+  border-radius: 4px;
+}
+
+.work-back a:hover {
+  color: #fff;
+  background: #333;
+}
+
+@media screen and (max-width: 767px) {
+  .work-page #wrapper {
+    padding-top: 84px;
+  }
+
+  .work-hero {
+    padding: 40px 0 28px;
+  }
+
+  .work-hero .inner,
+  .work-body .inner,
+  .work-cover {
+    padding: 0 16px;
+  }
+
+  .work-title {
+    font-size: 26px;
+  }
+
+  .work-lead {
+    font-size: 14px;
+  }
+
+  .work-body {
+    padding: 40px 0 60px;
+  }
+
+  .work-facts {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 40px;
+  }
+
+  .work-fact {
+    padding: 14px 8px;
+  }
+
+  .work-fact-value {
+    font-size: 20px;
+  }
+
+  .work-section h2 {
+    font-size: 18px;
+  }
+
+  .work-figure-row {
+    grid-template-columns: 1fr;
+  }
+
+  .work-stack {
+    grid-template-columns: 100px 1fr;
+  }
+
+  .work-pager {
+    flex-direction: column;
+  }
+}
