@@ -25,7 +25,6 @@
     <nav id="gnav" class="fixed">
       <ul>
         <li><a href="#works">WORKS</a></li>
-        <li><a href="#feature">LINE Things Drink Bar</a></li>
         <li><a href="#about">ABOUT</a></li>
         <li><a href="#contact">CONTACT</a></li>
       </ul>
@@ -37,6 +36,57 @@
           <div class="logo-desc">PORTFOLIO</div>
         </h1>
       </div>
+      <section class="pickup" id="pickup" aria-roledescription="carousel" aria-label="ピックアップ作品">
+        <div class="pickup-viewport">
+          <div class="pickup-slide is-active" aria-roledescription="slide" aria-label="1 / 4">
+            <a class="pickup-link" href="works/kakiire.html">
+              <span class="pickup-image"><img src="img/works/kakiire/hero.png" width="1920" height="1080" alt="Kakiire の公式サイトのトップ"></span>
+              <span class="pickup-caption">
+                <span class="pickup-label">PICKUP</span>
+                <span class="pickup-title">Kakiire（書き入れ）</span>
+                <span class="pickup-text">人も AI も書き込める、あとから直せるスクショ注釈 Mac アプリ</span>
+                <span class="pickup-more">詳しく見る</span>
+              </span>
+            </a>
+          </div>
+          <div class="pickup-slide" aria-roledescription="slide" aria-label="2 / 4">
+            <a class="pickup-link" href="works/claude-plays-dq1.html">
+              <span class="pickup-image"><img src="img/works/cp-dq1/main.png" width="1920" height="1080" alt="「AIが画面だけでドラクエ1」のロゴと AI の地図メモ"></span>
+              <span class="pickup-caption">
+                <span class="pickup-label">PICKUP</span>
+                <span class="pickup-title">AI が画面だけでドラクエ1</span>
+                <span class="pickup-text">Claude が画面だけを見てドラクエを遊び、その心の声を実況動画にする</span>
+                <span class="pickup-more">詳しく見る</span>
+              </span>
+            </a>
+          </div>
+          <div class="pickup-slide" aria-roledescription="slide" aria-label="3 / 4">
+            <a class="pickup-link" href="works/protopedia-video-maker.html">
+              <span class="pickup-image"><img src="img/works/protopedia-video-maker.png" width="1024" height="576" alt="ProtoPedia Video Maker のサムネイル"></span>
+              <span class="pickup-caption">
+                <span class="pickup-label">PICKUP</span>
+                <span class="pickup-title">ProtoPedia Video Maker</span>
+                <span class="pickup-text">作品 URL を送るだけで、紹介動画を夜のうちに全自動で作って公開</span>
+                <span class="pickup-more">詳しく見る</span>
+              </span>
+            </a>
+          </div>
+          <div class="pickup-slide" aria-roledescription="slide" aria-label="4 / 4">
+            <a class="pickup-link" href="works/tech-post-cast.html">
+              <span class="pickup-image"><img src="img/works/tech-post-cast.png" width="1024" height="768" alt="Tech Post Cast のロゴ"></span>
+              <span class="pickup-caption">
+                <span class="pickup-label">PICKUP</span>
+                <span class="pickup-title">Tech Post Cast</span>
+                <span class="pickup-text">Qiita の話題の記事を AI の MC が解説するラジオ番組を、毎朝自動で配信</span>
+                <span class="pickup-more">詳しく見る</span>
+              </span>
+            </a>
+          </div>
+          <button type="button" class="pickup-arrow pickup-prev" aria-label="前の作品">&#8249;</button>
+          <button type="button" class="pickup-arrow pickup-next" aria-label="次の作品">&#8250;</button>
+        </div>
+        <div class="pickup-dots" role="tablist" aria-label="ピックアップ作品を選ぶ"></div>
+      </section>
     </header>
     <main id="contents">
       <section class="section" id="works">
@@ -51,17 +101,26 @@
           </div>
           <div class="section-body card-wrapper my-gallery">
             <div class="card">
-              <a href="img/works/kanimachi.jpg" data-size="1024x768" class="card-image hover-action-01">
-                <img class="lazyload fadein" src="img/placeholder4x3.png" data-src="img/works/kanimachi.jpg" alt="Kanimachi（カニマチ）" />
+              <a href="img/works/kakiire/hero.png" data-size="1920x1080" class="card-image hover-action-01">
+                <img class="lazyload fadein" src="img/placeholder4x3.png" data-src="img/works/kakiire/hero.png" alt="Kakiire（書き入れ）" />
               </a>
               <div class="card-caption">
-                <div class="card-caption-title">Kanimachi（カニマチ）</div>
-                <div class="card-caption-info">
-                  並列で動かしている Claude Code のどのセッションが承認や回答を待っているかを、M5Stack の画面とキャラクターの動きで知らせる卓上デバイス /
-                  画面のキャラクターとケースの形は Anthropic の「Clawd」をもとにした非公式のファン制作。ケースは Juppi さんの MakerWorld のモデル 3116911（CC BY 4.0）を改変
-                </div>
+                <div class="card-caption-title">Kakiire（書き入れ）</div>
+                <div class="card-caption-info">スクショに矢印・枠・文字を書き入れ、モザイクで隠せる Mac アプリ / あとから直せる編集ファイルと、AI から使える MCP サーバーつき</div>
                 <div class="card-caption-url">
-                  <a class="url-link" href="https://protopedia.net/prototype/9972" target="_blank">Link</a>
+                  <a class="url-link" href="works/kakiire.html">詳細</a> / <a class="url-link" href="https://kakiire.tep-lab.com/" target="_blank">Link</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <a href="img/works/cp-dq1/main.png" data-size="1920x1080" class="card-image hover-action-01">
+                <img class="lazyload fadein" src="img/placeholder4x3.png" data-src="img/works/cp-dq1/main.png" alt="AI が画面だけでドラクエ1" />
+              </a>
+              <div class="card-caption">
+                <div class="card-caption-title">AI が画面だけでドラクエ1（ClaudePlaysDQ1）</div>
+                <div class="card-caption-info">Claude が画面だけを見て FC 版ドラゴンクエストを遊び、その心の声を台本にしたゆっくり実況動画のシリーズ</div>
+                <div class="card-caption-url">
+                  <a class="url-link" href="works/claude-plays-dq1.html">詳細</a> / <a class="url-link" href="https://www.youtube.com/playlist?list=PLSFB1cTaIYOc" target="_blank">Link</a>
                 </div>
               </div>
             </div>
@@ -73,7 +132,22 @@
                 <div class="card-caption-title">ProtoPedia Video Maker</div>
                 <div class="card-caption-info">ProtoPedia の作品URLを送ると、紹介動画やサムネイル、バッジを夜間に自動生成するサービス / 動画生成リクエスト 約150件</div>
                 <div class="card-caption-url">
-                  <a class="url-link" href="https://pp-vm.com" target="_blank">Link</a>
+                  <a class="url-link" href="works/protopedia-video-maker.html">詳細</a> / <a class="url-link" href="https://pp-vm.com" target="_blank">Link</a>
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <a href="img/works/kanimachi.jpg" data-size="1024x768" class="card-image hover-action-01">
+                <img class="lazyload fadein" src="img/placeholder4x3.png" data-src="img/works/kanimachi.jpg" alt="Kanimachi（カニマチ）" />
+              </a>
+              <div class="card-caption">
+                <div class="card-caption-title">Kanimachi（カニマチ）</div>
+                <div class="card-caption-info">
+                  並列で動かしている Claude Code のどのセッションが承認や回答を待っているかを、M5Stack の画面とキャラクターの動きで知らせる卓上デバイス /
+                  画面のキャラクターとケースの形は Anthropic の「Clawd」をもとにした非公式のファン制作。ケースは Juppi さんの MakerWorld のモデル 3116911（CC BY 4.0）を改変
+                </div>
+                <div class="card-caption-url">
+                  <a class="url-link" href="https://protopedia.net/prototype/9972" target="_blank">Link</a>
                 </div>
               </div>
             </div>
@@ -97,7 +171,7 @@
                 <div class="card-caption-title">Tech Post Cast</div>
                 <div class="card-caption-info">Qiita で話題の技術記事を AI の MC が解説するラジオ番組を、毎朝自動で配信するサービス / ProtoPedia Award 2025 ひげだるま賞</div>
                 <div class="card-caption-url">
-                  <a class="url-link" href="https://techpostcast.com/" target="_blank">Link</a>
+                  <a class="url-link" href="works/tech-post-cast.html">詳細</a> / <a class="url-link" href="https://techpostcast.com/" target="_blank">Link</a>
                 </div>
               </div>
             </div>
@@ -149,7 +223,7 @@
                 <div class="card-caption-title">LINE Things Drink Bar</div>
                 <div class="card-caption-info">LINE Things Mini Award エンジニア部門 最優秀賞</div>
                 <div class="card-caption-url">
-                  <a class="url-link" href="#feature">Link</a>
+                  <a class="url-link" href="https://protopedia.net/prototype/051928341be67dcba03f0e04104d9047" target="_blank">Link</a>
                 </div>
               </div>
             </div>
@@ -189,53 +263,6 @@
           </div>
         </div>
       </section>
-      <section class="section" id="feature">
-        <div class="inner">
-          <div class="section-title-area">
-            <h2 class="section-title">LINE Things Drink Bar</h2>
-            <div class="section-intro">
-              キャッシュレス決済機能を導入したジュース自動販売機のプロトタイプ
-            </div>
-          </div>
-          <div class="section-body">
-            <div class="section-image">
-              <a href="https://protopedia.net/prototype/051928341be67dcba03f0e04104d9047" class="hover-action-01"
-                target="_blank"><img src="img/feature/LINEThingsDrinkBarOutlook.jpg" alt=""></a>
-              <br>
-            </div>
-            <div class="section-desc">
-              <div class="section-text">
-                担当：</span><br>Planning / Software Programming / Hardware Building
-              </div><br>
-              <div class="section-text">
-                受賞：</span><br>LINE Things Mini Award エンジニア部門 最優秀賞
-              </div><br>
-              <span class="text-bold">LINE Things Drink Bar とは：</span><br>
-              <p>
-                「LINE Things Drink Bar」は、LINE Pay での決済機能と、LINE アプリからハードウェアを操作できるIoT プラットフォームであるLINE Things
-                に対応したジュースの自動販売機のプロトタイプです。
-              </p><br>
-              <p>
-                商品（ジュース）の選択から支払い（LINE Pay での決済）、ハードウェアへのジュース抽出の指示、購入後の抽選に至るすべてをLINE アプリ一つで操作できます。
-              </p>
-              <p>
-                ここまでの話では自動販売機の操作をLINE アプリで出来るようにしただけではないか、と思われるかもしれませんが、LINE に対応することでユーザー個々を識別（LINE の各API ではユーザー固有の識別子
-                <b>userId</b> が利用）できます。
-              </p>
-              <p>
-                つまり、ユーザー単位で、いつ・どの商品を、どの自動販売機で購入した（または購入しなかった）かなどの行動履歴を把握できるようになります。<br>
-                LINE Pay とLINE Things
-                などを組み合わせることで、これまでオンラインでのサービス以外では把握が難しかったユーザー単位での利用状況が、自動販売機だけでなくさまざまなオフラインの場面でも把握できるようになるため、オンラインとオンライン両方のユーザー行動履歴を掛け合わせたレコメンドなど、これまでにないサービスを展開することも可能になります。
-              </p>
-              <p>
-                <a href="https://speakerdeck.com/sumihiro3/line-things-x-line-pay-dui-ying-line-things-drink-bar" target="_blank">解説資料はこちら</a><br>
-                <a href="https://vimeo.com/370683492">デモ動画はこちら</a>
-              </p>
-            </div>
-          </div>
-        </div>
-  </div>
-  </section>
   <section class="section" id="about">
     <div class="inner">
       <div class="section-title-area">

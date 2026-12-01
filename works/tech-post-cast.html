@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Tech Post Cast | Sumihiro Kagawa ポートフォリオ">
+  <meta property="og:url" content="https://sumihiro3.github.io/works/tech-post-cast.html">
+  <meta property="og:description" content="Qiita で話題の技術記事を AI の MC が解説するラジオ番組を、毎朝自動で作って配信するサービス。">
+  <meta property="og:image" content="https://sumihiro3.github.io/img/works/tech-post-cast.png">
+  <meta name="description" content="Qiita で話題の技術記事を AI の MC が解説するラジオ番組を、毎朝自動で作って配信するサービス。">
+  <title>Tech Post Cast | Sumihiro Kagawa ポートフォリオ</title>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:700" rel="stylesheet">
+  <link href="../css/reset.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+  <link href="../css/work.css" rel="stylesheet">
+  <link rel="shortcut icon" href="../img/favicon.ico">
+  <link rel="canonical" href="https://sumihiro3.github.io/works/tech-post-cast.html">
+</head>
+
+<body class="work-page">
+  <div id="wrapper">
+    <nav id="gnav" class="fixed">
+      <ul>
+        <li><a href="../index.html">TOP</a></li>
+        <li><a href="../index.html#works" class="is-current">WORKS</a></li>
+        <li><a href="../index.html#about">ABOUT</a></li>
+        <li><a href="../index.html#contact">CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <header class="work-hero">
+      <div class="inner">
+        <div class="work-breadcrumb"><a href="../index.html">TOP</a> / <a href="../index.html#works">WORKS</a> / Tech Post Cast</div>
+        <h1 class="work-title">Tech Post Cast</h1>
+        <p class="work-lead">Qiita で話題の技術記事を AI の MC が解説するラジオ番組を、<br class="pc">毎朝自動で作って配信しています。「読む」から「聴く」へ。</p>
+        <ul class="work-tags">
+          <li>TypeScript</li>
+          <li>NestJS</li>
+          <li>Nuxt3</li>
+          <li>PostgreSQL / pgvector</li>
+          <li>Gemini TTS</li>
+          <li>Cloudflare</li>
+        </ul>
+        <div class="work-links">
+          <a class="is-primary" href="https://techpostcast.com/" target="_blank" rel="noopener">番組を聴く</a>
+          <a href="https://open.spotify.com/show/5RpulDOnvdqKdZc5rZ9jzD" target="_blank" rel="noopener">Spotify</a>
+          <a href="https://podcasts.apple.com/us/podcast/tech-post-cast/id1790035669" target="_blank" rel="noopener">Apple Podcasts</a>
+          <a href="https://www.youtube.com/playlist?list=PLtafUFEHRNL_yFrmYht9Bw1Sec2T8m2Sv" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://protopedia.net/prototype/6632" target="_blank" rel="noopener">ProtoPedia</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="work-cover">
+      <img src="../img/works/tpc/program.png" width="1600" height="1038" alt="Tech Post Cast の番組ページ。音声プレーヤーと、紹介記事ごとのチャプター一覧">
+    </div>
+
+    <main class="work-body">
+      <div class="inner">
+        <div class="work-facts">
+          <div class="work-fact">
+            <div class="work-fact-value">毎朝7時</div>
+            <div class="work-fact-label">2025年1月1日から配信</div>
+          </div>
+          <div class="work-fact">
+            <div class="work-fact-value">691 本</div>
+            <div class="work-fact-label">配信した番組（2026-11-22 時点）</div>
+          </div>
+          <div class="work-fact">
+            <div class="work-fact-value">2,574 本</div>
+            <div class="work-fact-label">紹介した記事</div>
+          </div>
+          <div class="work-fact">
+            <div class="work-fact-value">ひげだるま賞</div>
+            <div class="work-fact-label">ProtoPedia Award 2025</div>
+          </div>
+        </div>
+
+        <section class="work-section">
+          <h2>どんな作品か</h2>
+          <p>
+            Qiita で話題になっている技術記事を、AI の MC「ポステル」と専門家「ジョン」が対話形式で解説するラジオ番組を、毎朝自動で作って配信するサービスです。1本は5〜10分ほどで、記事ごとにチャプターが付いているので、気になる記事だけを選んで聴けます。
+          </p>
+          <p>
+            公式サイトのほか、Spotify・Apple Podcasts・Amazon Music・YouTube でも配信しており、RSS で好きなポッドキャストアプリから購読できます。
+          </p>
+        </section>
+
+        <section class="work-section">
+          <h2>作った理由</h2>
+          <p>
+            以前は通勤中に技術記事を読んでいましたが、リモートワークになって、まとまった時間が取りにくくなりました。Zenn の記事を読み上げる zenncast に刺激を受け、もっと聴きやすい番組を目指して作りました。
+          </p>
+        </section>
+
+        <section class="work-section">
+          <h2>仕組み</h2>
+          <p>毎朝7時に、次の流れが自動で動きます。</p>
+          <ol class="work-list">
+            <li>Qiita API で人気の記事を取得</li>
+            <li>記事を要約し、2人の掛け合いの台本を作る（Gemini・OpenAI API、mastra のワークフロー）</li>
+            <li>Gemini の TTS で2人の声を合成</li>
+            <li>ffmpeg で BGM とジングルを重ね、記事ごとのチャプターを書き込む</li>
+            <li>音声を Cloudflare R2 に置き、番組を DB に保存</li>
+            <li>Nuxt3 で番組ページとポッドキャスト用の RSS を静的に作り、Cloudflare Pages に公開</li>
+          </ol>
+          <p>8時30分に公開されたかを確認し、失敗したときや毎朝のまとめは Slack に通知します。</p>
+          <figure class="work-figure">
+            <img loading="lazy" src="../img/works/tpc/flow.png" width="1600" height="705" alt="ラジオ番組の生成フロー図">
+            <figcaption>ラジオ番組の生成フロー</figcaption>
+          </figure>
+          <figure class="work-figure">
+            <img loading="lazy" src="../img/works/tpc/system.png" width="1600" height="1283" alt="Tech Post Cast のシステム構成図。自宅の Mac mini で番組を作り、Cloudflare で配信する">
+            <figcaption>システム構成（2026年11月〜）。番組は自宅の Mac mini で作り、配信は Cloudflare</figcaption>
+          </figure>
+        </section>
+
+        <section class="work-section">
+          <h2>工夫したところ</h2>
+          <h3>要約の読み上げではなく、ラジオ番組にする</h3>
+          <p>
+            要約をただ読み上げるだけでは、聴いていてすぐに飽きてしまいました。そこで FM のラジオ番組を参考に、オープニング・ジングル・エンディングを入れ、2人の掛け合いで進む構成にしています。MC の名前「ポステル」は、インターネットの父と呼ばれるジョン・ポステルにちなんでいます。
+          </p>
+          <h3>チャプターを必ず付ける</h3>
+          <p>
+            聴きたい記事に1回の操作で飛べるよう、すべての番組に記事ごとのチャプターを付けています。後になって、一部のアプリで mp3 のチャプターが読めない不具合が見つかり、ID3v2.3 形式で書き出すように直しました。
+          </p>
+          <h3>配信コストを抑える</h3>
+          <p>
+            毎日の音声を配るため、データ転送料のかからない Cloudflare R2 と Pages を選びました。R2 は S3 互換なので、S3 からの切り替えも小さな変更で済みました。
+          </p>
+          <h3>運用する場所を、クラウドから手元へ</h3>
+          <p>
+            AWS Lambda、Cloud Run と Neon を経て、2026年11月からは自宅の Mac mini 上の Docker と launchd で番組を作っています。移行の手順書を作って切り替え作業を約7分に収め、あわせて欠けていた11日分の番組の生成、DB の毎日のバックアップ（3世代）、毎朝の Slack まとめ通知を整えました。
+          </p>
+          <h3>展示用の専用プレーヤー</h3>
+          <p>
+            展示会で番組を聴いてもらうため、M5Stack Tab5 上でオフラインで動くプレーヤーも作っています。mp3 に書き込んだチャプター情報を読み、記事ごとに頭出しできます。
+          </p>
+        </section>
+
+        <section class="work-section">
+          <h2>技術スタック</h2>
+          <dl class="work-stack">
+            <dt>番組の生成</dt>
+            <dd>TypeScript、NestJS、mastra、Gemini（台本・TTS）、OpenAI API（要約・ベクトル化）、ffmpeg</dd>
+            <dt>サイト</dt>
+            <dd>Nuxt3（静的生成）、Cloudflare Pages、ポッドキャスト用 RSS</dd>
+            <dt>データ</dt>
+            <dd>PostgreSQL 16 + pgvector（似た番組の検索）、Prisma、Cloudflare R2</dd>
+            <dt>運用</dt>
+            <dd>Mac mini、Docker Compose、launchd、Slack 通知、pnpm のモノレポ</dd>
+          </dl>
+        </section>
+
+        <nav class="work-pager">
+          <a href="protopedia-video-maker.html"><span class="work-pager-label">← 前の作品</span>ProtoPedia Video Maker</a>
+        </nav>
+        <div class="work-back"><a href="../index.html#works">WORKS 一覧へ戻る</a></div>
+      </div>
+    </main>
+
+    <footer id="footer">
+      <div class="inner">
+        <div class="copyright">Copyright&copy;Sumihiro Kagawa. All Rights Reserved.</div>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ProtoPedia Video Maker | Sumihiro Kagawa ポートフォリオ">
+  <meta property="og:url" content="https://sumihiro3.github.io/works/protopedia-video-maker.html">
+  <meta property="og:description" content="ProtoPedia の作品 URL を送ると、紹介動画・サムネイル・バッジを夜のうちに自動で作って公開するサービス。">
+  <meta property="og:image" content="https://sumihiro3.github.io/img/works/protopedia-video-maker.png">
+  <meta name="description" content="ProtoPedia の作品 URL を送ると、紹介動画・サムネイル・バッジを夜のうちに自動で作って公開するサービス。">
+  <title>ProtoPedia Video Maker | Sumihiro Kagawa ポートフォリオ</title>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:700" rel="stylesheet">
+  <link href="../css/reset.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+  <link href="../css/work.css" rel="stylesheet">
+  <link rel="shortcut icon" href="../img/favicon.ico">
+  <link rel="canonical" href="https://sumihiro3.github.io/works/protopedia-video-maker.html">
+</head>
+
+<body class="work-page">
+  <div id="wrapper">
+    <nav id="gnav" class="fixed">
+      <ul>
+        <li><a href="../index.html">TOP</a></li>
+        <li><a href="../index.html#works" class="is-current">WORKS</a></li>
+        <li><a href="../index.html#about">ABOUT</a></li>
+        <li><a href="../index.html#contact">CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <header class="work-hero">
+      <div class="inner">
+        <div class="work-breadcrumb"><a href="../index.html">TOP</a> / <a href="../index.html#works">WORKS</a> / ProtoPedia Video Maker</div>
+        <h1 class="work-title">ProtoPedia Video Maker</h1>
+        <p class="work-lead">ProtoPedia の作品 URL を送るだけで、紹介動画・サムネイル・バッジを<br class="pc">夜のうちに自動で作って公開するサービスです。</p>
+        <ul class="work-tags">
+          <li>Claude Code</li>
+          <li>TypeScript</li>
+          <li>Remotion</li>
+          <li>音声合成</li>
+          <li>Cloudflare Workers</li>
+          <li>Hono</li>
+        </ul>
+        <div class="work-links">
+          <a class="is-primary" href="https://pp-vm.com/" target="_blank" rel="noopener">サイトを見る</a>
+          <a href="https://pp-vm.com/w/9838" target="_blank" rel="noopener">この作品の紹介動画</a>
+          <a href="https://protopedia.net/prototype/9838" target="_blank" rel="noopener">ProtoPedia</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="work-cover">
+      <img src="../img/works/protopedia-video-maker.png" width="1024" height="576" alt="ProtoPedia Video Maker のサムネイル。ProtoPedia の作品を紹介動画に全自動、という見出しと仕組みの図">
+    </div>
+
+    <main class="work-body">
+      <div class="inner">
+        <div class="work-facts">
+          <div class="work-fact">
+            <div class="work-fact-value">約150件</div>
+            <div class="work-fact-label">動画生成リクエスト</div>
+          </div>
+          <div class="work-fact">
+            <div class="work-fact-value">10〜12本</div>
+            <div class="work-fact-label">1晩で作って公開する本数</div>
+          </div>
+          <div class="work-fact">
+            <div class="work-fact-value">0〜7時</div>
+            <div class="work-fact-label">無人で制作する時間帯</div>
+          </div>
+          <div class="work-fact">
+            <div class="work-fact-value">2026.10</div>
+            <div class="work-fact-label">公開（10月13日）</div>
+          </div>
+        </div>
+
+        <section class="work-section">
+          <h2>どんな作品か</h2>
+          <p>
+            ProtoPedia に登録された作品を、ProtoPedia の番組「ProtoPediaの時間」でおなじみの BANNO さんと HIGEDARUMA さんの2人が、掛け合いで紹介する動画にするサービスです。作品ページの URL を依頼フォームに入れておくと、夜のうちに下調べ・台本・声・映像まで作って公開します。
+          </p>
+          <p>
+            作品の作者には、動画・ティーザー・サムネイル・説明文をまとめた「作者キット」と、作品ページに貼れるバッジ、再生数などの統計ページを用意しています。
+          </p>
+        </section>
+
+        <section class="work-section">
+          <h2>作った理由</h2>
+          <p>
+            ProtoPedia の作品ページは文章と画像が中心で、作品の工夫が分野の外の人には伝わりにくいと感じていました。前作の「ゆっくり動画スタジオ」（GitHub のリポジトリを解説する動画を自動で作る作品）を BANNO さん・HIGEDARUMA さんが見つけてくださり、「ProtoPediaの時間のような紹介動画を作れないか」とコメントをもらったのが始まりです。声のクローン用の録音や素材も、お二人から提供していただきました。
+          </p>
+        </section>
+
+        <section class="work-section">
+          <h2>使い方</h2>
+          <ol class="work-list">
+            <li>依頼フォームに作品ページの URL を入れます。依頼できる作品か、すでに動画があるか、順番待ちかがその場で分かります（対象は CC BY 4.0 の作品）</li>
+            <li>夜0〜7時に順番に制作します。状況ページで公開の目安が分かり、公開されると Web Push で知らせます</li>
+            <li>見る人は、チャプター付きのプレーヤー、文字起こし、イベント別・作者別の連続再生で動画を楽しめます</li>
+            <li>作者は作者キットやバッジを使えます。内容に不満があれば取り下げも申請できます</li>
+          </ol>
+          <div class="work-figure-row">
+            <figure class="work-figure">
+              <img loading="lazy" src="../img/works/ppvm/home.png" width="1280" height="800" alt="ProtoPedia Video Maker のトップページ。紹介動画の一覧">
+              <figcaption>紹介動画の一覧</figcaption>
+            </figure>
+            <figure class="work-figure">
+              <img loading="lazy" src="../img/works/ppvm/video.png" width="1280" height="800" alt="紹介動画のページ。チャプター付きプレーヤーと文字起こし">
+              <figcaption>動画のページ（チャプター・文字起こし付き）</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="work-section">
+          <h2>仕組み</h2>
+          <figure class="work-figure">
+            <img loading="lazy" src="../img/works/ppvm/system-diagram.png" width="1920" height="1080" alt="ProtoPedia Video Maker のしくみ。Mac mini で作品情報の取得から公開までを行い、Cloudflare でサイトを届ける">
+            <figcaption>作るのは手元の Mac mini、届けるのは Cloudflare</figcaption>
+          </figure>
+          <ol class="work-list">
+            <li>ProtoPedia API v2 で作品情報と画像を取得</li>
+            <li>作品ページ・関連リンク・デモ動画などを下調べ（Gemini Notebook と ProtoPedia の MCP サーバー）</li>
+            <li>Claude Code のスキルで台本を書き、4つの観点でレビューして直す</li>
+            <li>読み方の辞書でチェックしてから、2人の声で1行ずつ音声合成（Irodori-TTS、本人の声からクローン）</li>
+            <li>Remotion でオープニング・本編・エンディング・サムネイルを 1920×1080 で書き出し、FFmpeg で結合</li>
+            <li>動画と作者キットを Cloudflare R2 へアップロードして公開。Discord に通知し、台本は GitHub の PR に残す</li>
+          </ol>
+          <p>
+            制作は、Claude アプリの定期タスクが夜0〜7時に20分おきに起動し、1回に1件ずつ無人で進めます。制作する Mac mini は外からの接続を受けず、Cloudflare 側の依頼を取りに行く pull 型にしています。
+          </p>
+        </section>
+
+        <section class="work-section">
+          <h2>工夫したところ</h2>
+          <h3>対話用の Claude Code を、夜中に無人で動かす</h3>
+          <p>
+            手順書に「質問しない」と明記し、依頼の受け取りには6時間の期限を付け、途中で止まっても続きから再開できるようにしました。定期タスクでは、そのフォルダ専用に登録した MCP サーバーが読み込まれないという落とし穴もあり、運用しながら一つずつ潰しています。
+          </p>
+          <h3>参照音声のノイズまで声に写る問題</h3>
+          <p>
+            声のクローン用の参照音声の音量を上げたところ、背景のノイズまで声の一部として再現されてしまいました。先に SN 比を測り、低ければノイズを除去する処理を挟むことで、ノイズを -55dB から -74dB まで下げています。
+          </p>
+          <h3>別々に描かれた立ち絵で口パクを作る</h3>
+          <p>
+            表情ごとに別々に描かれた立ち絵は、絵ごとに輪郭が少しずつずれています。口とメガネのレンズの内側だけを位置合わせして重ねることで、自然な口パクにしました。
+          </p>
+          <h3>オープニングは拍の表1つから組み立てる</h3>
+          <p>
+            128BPM の拍の表1つから、映像の切り替えと BGM を組み立てています。Remotion が書き出す AAC には約43ms の音ズレがあったため、相互相関で測って FFmpeg で詰め、0.3ms まで減らしました。
+          </p>
+          <h3>無料枠で回る設計</h3>
+          <p>
+            サイトは Cloudflare の無料枠で回るように作っています。検索の索引はブラウザ側で読み込んで1年キャッシュし、ProtoPedia からの取得は10分ごとに10件までに絞りました。試算では、1,000作品を扱っても月300〜450円に収まります。
+          </p>
+        </section>
+
+        <section class="work-section">
+          <h2>技術スタック</h2>
+          <dl class="work-stack">
+            <dt>制作</dt>
+            <dd>Claude Code（スキル・定期タスク）、TypeScript、Zod、Remotion / React、FFmpeg</dd>
+            <dt>音声</dt>
+            <dd>Irodori-TTS（声のクローン）、WhisperX（話者分離・口調の抽出）</dd>
+            <dt>下調べ</dt>
+            <dd>ProtoPedia API v2、Gemini Notebook、ProtoPedia の MCP サーバー</dd>
+            <dt>サイト</dt>
+            <dd>Cloudflare Workers（Hono）、D1、R2、Turnstile、Web Push</dd>
+            <dt>運用</dt>
+            <dd>pnpm workspaces（サイトと制作側で型を共有）、GitHub Actions、Discord 通知</dd>
+          </dl>
+        </section>
+
+        <nav class="work-pager">
+          <a href="claude-plays-dq1.html"><span class="work-pager-label">← 前の作品</span>AI が画面だけでドラクエ1</a>
+          <a class="is-next" href="tech-post-cast.html"><span class="work-pager-label">次の作品 →</span>Tech Post Cast</a>
+        </nav>
+        <div class="work-back"><a href="../index.html#works">WORKS 一覧へ戻る</a></div>
+      </div>
+    </main>
+
+    <footer id="footer">
+      <div class="inner">
+        <div class="copyright">Copyright&copy;Sumihiro Kagawa. All Rights Reserved.</div>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>

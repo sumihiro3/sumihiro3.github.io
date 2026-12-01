@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Kakiire（書き入れ）| Sumihiro Kagawa ポートフォリオ">
+  <meta property="og:url" content="https://sumihiro3.github.io/works/kakiire.html">
+  <meta property="og:description" content="スクショに矢印・枠・文字を書き入れ、モザイクで隠せる Mac アプリ。あとから直せる編集ファイルと、AI から使える MCP サーバーつき。">
+  <meta property="og:image" content="https://sumihiro3.github.io/img/works/kakiire/hero.png">
+  <meta name="description" content="スクショに矢印・枠・文字を書き入れ、モザイクで隠せる Mac アプリ。あとから直せる編集ファイルと、AI から使える MCP サーバーつき。">
+  <title>Kakiire（書き入れ）| Sumihiro Kagawa ポートフォリオ</title>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:700" rel="stylesheet">
+  <link href="../css/reset.css" rel="stylesheet">
+  <link href="../css/style.css" rel="stylesheet">
+  <link href="../css/work.css" rel="stylesheet">
+  <link rel="shortcut icon" href="../img/favicon.ico">
+  <link rel="canonical" href="https://sumihiro3.github.io/works/kakiire.html">
+</head>
+
+<body class="work-page">
+  <div id="wrapper">
+    <nav id="gnav" class="fixed">
+      <ul>
+        <li><a href="../index.html">TOP</a></li>
+        <li><a href="../index.html#works" class="is-current">WORKS</a></li>
+        <li><a href="../index.html#about">ABOUT</a></li>
+        <li><a href="../index.html#contact">CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <header class="work-hero">
+      <div class="inner">
+        <div class="work-breadcrumb"><a href="../index.html">TOP</a> / <a href="../index.html#works">WORKS</a> / Kakiire</div>
+        <h1 class="work-title">Kakiire（書き入れ）</h1>
+        <p class="work-lead">スクショに矢印・枠・文字を書き入れ、見せたくない所はモザイクで隠せる Mac アプリ。<br class="pc">保存した後でも直せて、AI からも書き入れられます。</p>
+        <ul class="work-tags">
+          <li>macOS</li>
+          <li>Swift</li>
+          <li>AppKit</li>
+          <li>MCP</li>
+          <li>CLI</li>
+          <li>Claude Code</li>
+        </ul>
+        <div class="work-links">
+          <a class="is-primary" href="https://kakiire.tep-lab.com/" target="_blank" rel="noopener">公式サイト</a>
+          <a href="https://github.com/sumihiro3/kakiire" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://protopedia.net/prototype/10705" target="_blank" rel="noopener">ProtoPedia</a>
+          <a href="https://qiita.com/sumihiro3/items/cb6b62b3e880f2b57d1b" target="_blank" rel="noopener">Qiita 記事</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="work-cover">
+      <img src="../img/works/kakiire/hero.png" width="1920" height="1080" alt="Kakiire の公式サイトのトップ。スクショに書き入れた矢印・ハイライター・モザイクがレイヤーとして重なっている図">
+    </div>
+
+    <main class="work-body">
+      <div class="inner">
+        <div class="work-facts">
+          <div class="work-fact">
+            <div class="work-fact-value">約10日</div>
+            <div class="work-fact-label">最初のコミットから配布開始まで</div>
+          </div>
+          <div class="work-fact">
+            <div class="work-fact-value">v0.11.1</div>
+            <div class="work-fact-label">最新版（2026-11-28）</div>
+          </div>
+          <div class="work-fact">
+            <div class="work-fact-value">MIT</div>
+            <div class="work-fact-label">ライセンス（無料）</div>
+          </div>
+          <div class="work-fact">
+            <div class="work-fact-value">3 通り</div>
+            <div class="work-fact-label">アプリ・CLI・MCP から使える</div>
+          </div>
+        </div>
+
+        <section class="work-section">
+          <h2>どんな作品か</h2>
+          <p>
+            Kakiire は、スクリーンショットに矢印・枠・文字・吹き出し・番号スタンプを書き入れ、メールアドレスや顔をモザイクやぼかしで隠せる Mac アプリです。編集用の <code>.kakiire</code> ファイルで保存しておけば、矢印もモザイクもレイヤーのまま残るので、来週になってからでも直せます。
+          </p>
+          <p>
+            CLI と MCP サーバーも同梱しています。Claude Code などの AI に「この画面のメールアドレスを隠して、保存ボタンに矢印を付けて」と頼むと、AI が注釈を付けた画像を書き出します。AI が付けた注釈も、そのままアプリで開いて手直しできます。
+          </p>
+        </section>
+
+        <section class="work-section">
+          <h2>作った理由</h2>
+          <p>
+            長く Skitch を使ってきましたが、Skitch は Intel 版しかなく、Rosetta がなくなれば動かなくなります。代わりのアプリを探しても、多くは「書き出したら終わり」で、矢印の位置や文言を後から直せませんでした。
+          </p>
+          <p>
+            そこで、PSD と PNG の関係のように、編集用の <code>.kakiire</code> を主役にして、PNG や JPEG は書き出し専用にしました。開発は Claude Code と一緒に進め、最初のコミットから約10日で、アプリ・CLI・MCP サーバー・公証済みの配布・公式サイトまで揃えています。
+          </p>
+        </section>
+
+        <section class="work-section">
+          <h2>主な機能</h2>
+          <ul class="work-list">
+            <li>先細りの矢印（白い縁取りつき）、線、矩形、楕円、ハイライター、ペン</li>
+            <li>袋文字のテキスト、自動で番号が進むスタンプ、4種類の吹き出し</li>
+            <li>モザイクとぼかし。書き出した画像には、隠す前の画像も位置情報などのメタデータも残しません</li>
+            <li>レイヤーの並べ替え・ロック・表示切り替え、自動保存と版の履歴</li>
+            <li>範囲を撮ってすぐ編集（⌃⇧⌘5）。メニューバーに常駐し、完成した画像はドラッグで Finder・ブラウザー・Slack へ</li>
+            <li>Quick Look 拡張で、Finder に <code>.kakiire</code> のサムネイルとプレビューを表示</li>
+            <li>「ショートカット」アプリから呼び出せるアクション（App Intents）</li>
+            <li>CLI <code>kakiire annotate</code> と MCP サーバー <code>kakiire mcp</code></li>
+          </ul>
+          <figure class="work-figure">
+            <img loading="lazy" src="../img/works/kakiire/demo.gif" width="1000" height="563" alt="Kakiire でスクショに矢印と枠を書き入れ、モザイクをかける操作の様子">
+            <figcaption>スクショに矢印・枠を書き入れ、モザイクで隠す操作</figcaption>
+          </figure>
+        </section>
+
+        <section class="work-section">
+          <h2>仕組み</h2>
+          <p>
+            アプリ・Quick Look 拡張・CLI / MCP サーバーの3つの入り口が、同じ描画エンジンを使います。画面に表示する絵と書き出す画像を同じ Renderer で描くので、アプリで見たとおりの画像が書き出され、AI が描いた注釈もアプリで同じように見えます。
+          </p>
+          <figure class="work-figure">
+            <img loading="lazy" src="../img/works/kakiire/architecture.png" width="1920" height="1104" alt="Kakiire のシステム構成図。Kakiire.app、Quick Look 拡張、CLI / MCP サーバーが KakiireIO と KakiireCore を共有している">
+            <figcaption>システム構成。App → IO → Core の一方向に依存させ、Core は AppKit を使わない</figcaption>
+          </figure>
+          <figure class="work-figure">
+            <img loading="lazy" src="../img/works/kakiire/mcp-example.png" width="990" height="660" alt="MCP サーバー経由で AI が注釈を付けた画像の例">
+            <figcaption>MCP サーバー経由で、AI が注釈を付けた例</figcaption>
+          </figure>
+        </section>
+
+        <section class="work-section">
+          <h2>工夫したところ</h2>
+          <h3>「あとから直せる」ための設計</h3>
+          <p>
+            文書を値型の Document で持ち、変更はすべて EditOperation を通すようにしました。Undo はスナップショットで戻します。将来の版で増えた注釈を古い版で開いても、知らない注釈を消さずに保持して、保存し直しても壊れないようにしています。
+          </p>
+          <h3>モザイクを焼き込まない</h3>
+          <p>
+            モザイクは描くたびに元画像から計算し直すので、後から位置や範囲を動かせます。画像を回転すると、隠したはずの文字が端からのぞく不具合を実機の確認で見つけ、書き出す前に直しました。
+          </p>
+          <h3>壊れにくい保存形式</h3>
+          <p>
+            <code>.kakiire</code> は、macOS のパッケージ形式ではなく自前の zip 形式にしました。Google ドライブなどの同期でパッケージが壊れるのを避けるためです。中身は document.json・元画像・プレビュー画像で、Finder の Quick Look でもそのまま中身が見えます。
+          </p>
+          <h3>AI から使えるようにした</h3>
+          <p>
+            CLI と MCP サーバーはアプリと描画エンジンを共有しているので、AI が付けた注釈を人がアプリで手直しする、という分担ができます。社内で使ってもらった人からは「メールアドレスなどをまとめてモザイクにできて時短になる」という声をもらいました。
+          </p>
+          <h3>配布まで自動化</h3>
+          <p>
+            GitHub Actions でビルド・テスト・Developer ID 署名・Apple の公証まで行い、DMG と Homebrew tap で配っています。リリースは「下書き → 配布物を付ける → 公開」の順にして、公式サイトのダウンロードリンクが切れる時間を作らないようにしました。
+          </p>
+        </section>
+
+        <section class="work-section">
+          <h2>技術スタック</h2>
+          <dl class="work-stack">
+            <dt>アプリ</dt>
+            <dd>Swift / AppKit（macOS 15 以上・Apple Silicon）、App Intents、Quick Look 拡張</dd>
+            <dt>AI 連携</dt>
+            <dd>CLI（info / annotate / export）、MCP サーバー（stdio）</dd>
+            <dt>テスト・CI</dt>
+            <dd>swift test、GitHub Actions</dd>
+            <dt>配布</dt>
+            <dd>Developer ID 署名と公証済みの DMG、Homebrew tap、GitHub Releases</dd>
+            <dt>公式サイト</dt>
+            <dd>Cloudflare Pages（日本語・英語）</dd>
+          </dl>
+        </section>
+
+        <section class="work-section">
+          <h2>インストール</h2>
+          <p>公式サイトから DMG をダウンロードするか、Homebrew で入れられます。</p>
+          <p><code>brew install --cask sumihiro3/tap/kakiire</code></p>
+        </section>
+
+        <nav class="work-pager">
+          <a class="is-next" href="claude-plays-dq1.html"><span class="work-pager-label">次の作品 →</span>AI が画面だけでドラクエ1</a>
+        </nav>
+        <div class="work-back"><a href="../index.html#works">WORKS 一覧へ戻る</a></div>
+      </div>
+    </main>
+
+    <footer id="footer">
+      <div class="inner">
+        <div class="copyright">Copyright&copy;Sumihiro Kagawa. All Rights Reserved.</div>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>
