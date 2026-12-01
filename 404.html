@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>ページが見つかりません | Sumihiro Kagawa ポートフォリオ</title>
+  <script>
+    // GitHub Pages のパスは大文字・小文字を区別するので、短縮 URL を小文字で打たれた場合はここで転送する
+    (function () {
+      var map = {
+        kk: '/works/kakiire.html',
+        dq1: '/works/claude-plays-dq1.html',
+        ppvm: '/works/protopedia-video-maker.html',
+        tpc: '/works/tech-post-cast.html'
+      };
+      var key = location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+      if (Object.prototype.hasOwnProperty.call(map, key)) {
+        location.replace(map[key] + location.search + location.hash);
+      }
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:700" rel="stylesheet">
+  <link href="/css/reset.css" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
+  <link href="/css/work.css" rel="stylesheet">
+  <link rel="shortcut icon" href="/img/favicon.ico">
+</head>
+
+<body class="work-page">
+  <div id="wrapper">
+    <header class="work-hero">
+      <div class="inner">
+        <h1 class="work-title">404</h1>
+        <p class="work-lead">お探しのページが見つかりませんでした。</p>
+        <div class="work-links">
+          <a class="is-primary" href="/">トップページへ</a>
+          <a href="/#works">WORKS 一覧へ</a>
+        </div>
+      </div>
+    </header>
+  </div>
+</body>
+
+</html>
